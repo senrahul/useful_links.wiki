@@ -1,0 +1,2 @@
+1) [Django projects](https://medium.com/quick-code/top-tutorials-to-learn-django-framework-for-python-beginners-fe1a9e315aa9)
+2) [Software for interactive screen share for parties on both sides](https://anydesk.com/en)
